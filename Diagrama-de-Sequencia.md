@@ -19,7 +19,7 @@ sequenceDiagram
         participant PIR@{ "type": "database", "alias": "PurchasedItemsRepository" }
     end
 
-    box rgb(250, 240, 235) Serviços Externos
+    box rgb(74, 32, 11) Serviços Externos
         participant MP@{ "type": "boundary", "alias": "Mercado Pago API" }
     end
 
