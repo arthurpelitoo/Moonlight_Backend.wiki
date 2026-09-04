@@ -96,7 +96,7 @@ sequenceDiagram
             OR-->>-OS: boolean (affectedRows > 0)
             OS-->>-CS: boolean
             CS-->>-CC: ok
-            CC-->>-MP: 200
+            CC-->>MP: 200
         end
     end
 ```
