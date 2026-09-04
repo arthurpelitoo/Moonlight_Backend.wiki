@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     autonumber
     actor Cliente
@@ -44,3 +45,4 @@ sequenceDiagram
         CS-->>-CC: preference_id
         CC-->>-Cliente: 200 - preference_id
     end
+```
