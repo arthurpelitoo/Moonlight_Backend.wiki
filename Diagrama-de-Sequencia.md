@@ -14,7 +14,7 @@ sequenceDiagram
         participant OV@{ "type": "boundary", "alias": "order.validator" }
     end
 
-    box rgb(235, 250, 238) Persistência
+    box rgb(26, 49, 30) Persistência
         participant OR@{ "type": "database", "alias": "OrderRepository" }
         participant PIR@{ "type": "database", "alias": "PurchasedItemsRepository" }
     end
