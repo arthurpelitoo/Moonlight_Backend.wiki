@@ -1,6 +1,7 @@
 ## Criação de Checkout
 
 ´´´plantuml
+
 @startuml AD_Criacao_Checkout
 title Criação de Checkout (compra de jogos)
 
@@ -43,4 +44,5 @@ partition "PurchasedItemsService.createItems" {
 :Retorna preference_id ao frontend;
 stop
 @enduml
+
 ´´´
