@@ -6,7 +6,7 @@ sequenceDiagram
     
     actor Cliente
 
-    box rgb(235, 243, 250) Camada de Aplicação
+    box rgb(49, 53, 57) Camada de Aplicação
         participant CC@{ "type": "control", "alias": "CheckoutController" }
         participant CS@{ "type": "control", "alias": "CheckoutService" }
         participant OS@{ "type": "control", "alias": "OrderService" }
