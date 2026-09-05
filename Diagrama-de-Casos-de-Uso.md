@@ -1,93 +1,11 @@
 ## Caso de Uso do Admin
 
-```plantuml
-@startuml UC_Admin_Estudio
-left to right direction
-actor Administrador
-
-rectangle "Moonlight - Casos de Uso Administrativo" {
-  usecase "Atribuir Cargo a Usuário" as UC20
-  usecase "Suspender/Banir Usuário" as UC21
-  usecase "Gerenciar Categoria" as UC22
-  usecase "Gerenciar Promoção" as UC23
-  usecase "Aprovar/Rejeitar Jogo" as UC24
-  usecase "Aprovar/Rejeitar Reembolso" as UC25
-  usecase "Criar/Editar Jogo" as UC26
-  usecase "Fazer Upload de Mídia" as UC27
-
-  Administrador --> UC20
-  Administrador --> UC21
-  Administrador --> UC22
-  Administrador --> UC23
-  Administrador --> UC24
-  Administrador --> UC25
-  Administrador --> UC26
-
-  UC27 ..> UC26 : <<extend>>
-}
-@enduml
-```
+![Diagrama de Caso de Uso do Admin](https://cdn-0.plantuml.com/plantuml/dpng/VPBTIW915CVlvoaEtglveK68Q59188JX0nntJjk9tJboPbQYw66YYwvwYdsnHYLRiUrkcD_l_-VCnyG7r53acSde8K0GK4uV0rXMIWABCvW4KPZQd1txe6X5ZTb2T6b6q9YBk6oNQS8ClNYm14ilbKZWZJJWrG0KdXBqCJKDogk2DKOq5S2OACftvUYXX-MiUrQrxmk_9cT9svVeM4_aJbM-8IMNC6wx0wMYZ3zUzs_lJYMNyhFyE1JsZcPTgsnGsmjw8WxHlvNqOFR_DHT4-KeoVz07LNsc7EKhUr8wh5hN-48AotKcQC4IpCil-tkaSsFW-7MWsHplRx06TEf0jmxqwa2_3WpgmD0OsCqDhTP-0ovWDABdGCwEn-RDJE8YViXl)
 
 ## Caso de Uso do Cliente
 
-```plantuml
-@startuml UC_Cliente
-left to right direction
-actor Cliente
+![Diagrama de Caso de Uso do Cliente](https://cdn-0.plantuml.com/plantuml/dpng/VT7RRjH030RW-taAg_VRxcxPmw9gLHeE4X88WGhNRiPaBKt6QEnK5OYduL5uCOPKWnA5vlR_FojsvbeDatLjS86-6fX0ukPau3bHRIpHOMsIe0fCqSYvlp769X2SlHE9eTSBg515mHFSge2Nui_WXmFeb6hKF56XHxM4QQ6vGeNRQhaQWXUTvJ6kHs8z5E_ndXfC5pUTPWLlfH4jy788FrE2bsGOJgJWfPS5FXl2DvGerem9lh2U0giLjXcornmnyFVCAcc_9IneEpfGedR1Clf0dhtenGtV1HRBVHdOZGw-ny2OHjljX-2J1AxPClb8rDv9q7_ky7_twg4EdVx-9U0Hya9MlhnQEWVbPM2nEFQ_Vngjfz7bDDfCe-qqsasZ_JGwZAEoQ_zKS7x-k08yXwihUZ2A_dXyB3UbNFSbntovfz9kPzlTRBkVRGzpxMhvLFlJNLFqNHl-0000)
 
-rectangle "Moonlight - Casos de Uso do Cliente" {
-  usecase "Cadastrar-se" as UC01
-  usecase "Autenticar-se" as UC02
-  usecase "Navegar/Buscar Jogos" as UC03
-  usecase "Ver Detalhes do Jogo" as UC04
-  usecase "Gerenciar Wishlist" as UC05
-  usecase "Finalizar Compra" as UC06
-  usecase "Consultar Pedidos/Biblioteca" as UC07
-  usecase "Avaliar Jogo" as UC08
-  usecase "Solicitar Reembolso" as UC09
-  usecase "Solicitar Exclusão da Conta" as UC10
-
-  Cliente --> UC01
-  Cliente --> UC02
-  Cliente --> UC03
-  Cliente --> UC05
-  Cliente --> UC06
-  Cliente --> UC07
-  Cliente --> UC08
-  Cliente --> UC09
-  Cliente --> UC10
-
-  UC04 ..> UC03 : <<extend>>
-  UC05 ..> UC02 : <<include>>
-  UC06 ..> UC02 : <<include>>
-  UC07 ..> UC02 : <<include>>
-  UC08 ..> UC02 : <<include>>
-  UC09 ..> UC02 : <<include>>
-  UC10 ..> UC02 : <<include>>
-}
-@enduml
-
-```
 ## Caso de Uso do Estudio
 
-```plantuml
-@startuml UC_Estudio
-left to right direction
-actor "Estúdio Parceiro" as Estudio
-
-rectangle "Moonlight - Casos de Uso Estudio" {
-  usecase "Associar categorias existentes aos Proprios Jogos" as UC32
-  usecase "Gerenciar Promoção dos Proprios Jogos" as UC33
-  usecase "Criar/Editar Jogo (Rascunho)" as UC34
-  usecase "Enviar Jogo para Revisão" as UC35
-  usecase "Fazer Upload de Mídia" as UC36
-
-  Estudio --> UC32
-  Estudio --> UC33
-  Estudio --> UC34
-
-  UC36 ..> UC34 : <<extend>>
-  UC35 ..> UC34 : <<extend>>
-}
-@enduml
-```
+![Diagrama de Caso de Uso do Estudio](https://cdn-0.plantuml.com/plantuml/dpng/TP71IiD048Rl-nG_EUcX5MphGKgfb2e8XLBe0mpPCLr8CsLcKuhYqtZmv0jupOkvfWI2qjlop_VzGoPpYwIntfUkv9U8AD1Gx29yKCvZaCfH7aMHBIqstpu8rgGv1vKCP4XfdKBdVccgYfAHhKIgiYqPO44c1i_OcdHmXZS7rCOvMS8Vp2GFfCWfSY4QoC2dO96ho0PA_bhbe24zdgKGQnTl5wFRViiJArTjJOBtqdms7m9_qHtrtOKcxsRfGoHjCLnjoFAwsibr9upxmh8wXWuza18sV0oMDdRqf4y_qYihjeTIoCCpLisN3zIXTywXkmm6WrdtPN-YqVzedCos0SFXES0zfbC-fSlvsUmyd5mOlhjvUgJ__WC0)
